@@ -87,3 +87,10 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B00-20261214-0636-498r.json
+
+## 2026-12-14T06:37:44Z | S1-SQP2627 | OTHER | GATE PASS
+- part files: ERRATA 7
+- merged 7 row(s) into l1/ERRATA.csv · now 40
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHE-VAULT-B00-20261214-0637-507r.json
