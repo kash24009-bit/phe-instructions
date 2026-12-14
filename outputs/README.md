@@ -1,11 +1,11 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T07:36:25Z · batch B01.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T07:42:51Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B01-20261214-0736-786r.json](vault/PHE-VAULT-B01-20261214-0736-786r.json) · 786 rows in all
+- Newest vault: [PHE-VAULT-B01-20261214-0742-857r.json](vault/PHE-VAULT-B01-20261214-0742-857r.json) · 857 rows in all
 - Checks: 16/16 pass
 
-Status - batch 1 · 249 question rows saved · years closed: none yet
+Status - batch 1 · 307 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,8 +19,8 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2a constants saved for every paper that prints them (instructions pages)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S3 2025C-75S ledger (origin of series 75/S, compartment)
-- 5 received file(s) waiting to be mined.
+- Y2025 S5 scheme 75 (XII_048_MS_Physical Education.pdf)
+- 4 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -29,6 +29,7 @@ Optional (yours)
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
 | 2025-75 | 75 | MAIN | 62 | 62 | 0 | 4 | 7 | 0 |
+| 2025C-75S | 75/S | COMPT | 58 | 58 | 0 | 3 | 4 | 0 |
 | 2026-75 | 75 | MAIN | 61 | 61 | 0 | 5 | 6 | 98 |
 | 2026C-757 | 75/7 | COMPT | 57 | 57 | 0 | 2 | 2 | 103 |
 | SQP2627-048 | 048 | SQP | 69 | 69 | 0 | 10 | 8 | 73 |
