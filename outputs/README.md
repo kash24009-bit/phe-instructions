@@ -1,5 +1,5 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:08:48Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:08:53Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [PHE-VAULT-B00-20261214-0508-149r.json](vault/PHE-VAULT-B00-20261214-0508-149r.json) · 149 rows in all
@@ -12,6 +12,13 @@ Done
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
+- Y2026 S2a constants saved for every paper that prints them (instructions pages)
+- Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
+- Y2026 S3 2026-75 ledger (origin of series 75)
+- Y2026 S3 2026C-757 ledger (origin of series 75/7, compartment)
+- Y2026 S5 scheme 75 (Physical Education\Physical Edu_048_Eng_Final.pdf)
+- Y2026 S5 scheme 75/75/7 (PHYSICAL_EDUCATION\Marking_Scheme_Eng.pdf)
+- Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHE-08 Y§11)
 - 6 received file(s) waiting to be mined.
 
 Optional (yours)
