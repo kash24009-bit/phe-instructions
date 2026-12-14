@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:03:05Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:03:21Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B00-20261214-0503-116r.json](vault/PHE-VAULT-B00-20261214-0503-116r.json) · 116 rows in all
+- Newest vault: [PHE-VAULT-B00-20261214-0503-122r.json](vault/PHE-VAULT-B00-20261214-0503-122r.json) · 122 rows in all
 - Checks: 16/16 pass
 
 Status - batch 0 · 0 question rows saved · years closed: none yet
@@ -12,6 +12,7 @@ Done
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
+- 6 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
