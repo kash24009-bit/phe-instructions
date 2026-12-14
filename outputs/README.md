@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T08:15:11Z · batch B03.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T08:20:43Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B03-20261214-0815-1181r.json](vault/PHE-VAULT-B03-20261214-0815-1181r.json) · 1181 rows in all
+- Newest vault: [PHE-VAULT-B03-20261214-0820-1266r.json](vault/PHE-VAULT-B03-20261214-0820-1266r.json) · 1266 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 421 question rows saved · years closed: none yet
@@ -11,6 +11,7 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 4 file(s) fully mined
 - 2025: 4 file(s) fully mined
+- 2024: 2 file(s) fully mined
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
@@ -21,7 +22,7 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 papers with no scheme (2025C-75S): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 4 received file(s) waiting to be mined.
+- 2 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -29,7 +30,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
-| 2024-75 | 75 | MAIN | 57 | 57 | 0 | 7 | 6 | 0 |
+| 2024-75 | 75 | MAIN | 57 | 57 | 0 | 7 | 9 | 80 |
 | 2024C-75S | 75/S | COMPT | 57 | 57 | 0 | 8 | 3 | 0 |
 | 2025-75 | 75 | MAIN | 62 | 62 | 0 | 4 | 10 | 72 |
 | 2025C-75S | 75/S | COMPT | 58 | 58 | 0 | 3 | 6 | 67 |
