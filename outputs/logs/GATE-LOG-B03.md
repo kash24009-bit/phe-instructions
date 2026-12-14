@@ -12,3 +12,17 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: planned Y2024: 12 lines written from FILES
 - pack: PHE-VAULT-B03-20261214-0807-1033r.json
+
+## 2026-12-14T08:08:09Z | 2024-75 | S3 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 3, INSTANCES 57, FIGURES 7, FORMULAE 6
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 6
+- merged 3 row(s) into l1/CASES.csv · now 23
+- merged 57 row(s) into l1/INSTANCES.csv · now 364
+- merged 7 row(s) into l1/FIGURES.csv · now 31
+- merged 6 row(s) into l1/FORMULAE.csv · now 38
+- check-paper: PASS · 2024-75 · attempt B any 5, C any 5, E any 3; 37/37 questions · total 70/70
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B03-023: NEW -> IN-PROGRESS
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B03-20261214-0808-1108r.json
