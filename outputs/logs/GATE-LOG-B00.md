@@ -162,3 +162,7 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B00-20261214-0715-684r.json
+
+## 2026-12-14T07:15:24Z | checkpoint | Q-017: 2026 no-scheme line names a paper that has a scheme
+- validate: 16/16 checks pass
+- pack: PHE-VAULT-B00-20261214-0715-684r.json
