@@ -70,3 +70,8 @@ Every line below was written by phe_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B03-20261214-0826-1347r.json
+
+## 2026-12-14T08:36:19Z | checkpoint | Y2024 year check done
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B03-20261214-0836-1347r.json
