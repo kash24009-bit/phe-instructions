@@ -1,0 +1,70 @@
+instance_id,step_marks,key,numbers,note
+SQP2627-048-Q01,1,A,,p1 mark cell 1; printed answer 'A. Technical'
+SQP2627-048-Q02,1,C,,p1 mark cell 1; printed answer 'C. Both A and R are true and R is the correct explanation of A'
+SQP2627-048-Q03,1,A,,"p1 mark cell 1; printed answer 'A. A-(iii), B-(i), C-(iv), D-(ii)'"
+SQP2627-048-Q04,1,B,55 %,p1 mark cell 1; printed answer 'B. 55 %'
+SQP2627-048-Q05,1,A,,p1 mark cell 1; printed answer 'A. Vakrasana'
+SQP2627-048-Q06,1,C,,p1 mark cell 1; printed answer 'C. Matsendraasana'
+SQP2627-048-Q07,1,A,,p1 mark cell 1; printed answer 'A. Dr. Ludwig Guttman'
+SQP2627-048-Q08,1,C,,p1 mark cell 1; printed answer 'C. Calcium'
+SQP2627-048-Q09,1,D,,"p1 mark cell 1; printed answer 'D. B, C'"
+SQP2627-048-Q10,1,D,,p1 mark cell 1; printed answer 'D. Harvard'
+SQP2627-048-Q11,1,B,,p1 mark cell 1; printed answer 'B. Hypertrophy of muscles'
+SQP2627-048-Q12,1,B,,p1 mark cell 1; printed answer 'B. Sprain'
+SQP2627-048-Q13,1,C,,p1 mark cell 1; printed answer 'C. Reaction'
+SQP2627-048-Q14,1,B,,p1 mark cell 1; printed answer 'B. Effect of force on different movements done by human body'
+SQP2627-048-Q15,1,D,,p1 mark cell 1; printed answer 'D. Behavior'
+SQP2627-048-Q16,1,B,,"p1 mark cell 1; printed answer 'B. (A) is true, but (R) is false.'"
+SQP2627-048-Q17,1,B,,p1 mark cell 1; printed answer 'B. Intensity and volume'
+SQP2627-048-Q18,1,A,,p1 mark cell 1; printed answer 'A. Strength'
+SQP2627-048-Q19-d1,1,,,"cell prints 1+1=2 for whole Q19; first component: definition of osteoporosis (bone density decreases, bones weak and fragile)"
+SQP2627-048-Q19-d2,1,,,"cell prints 1+1=2 for whole Q19; second component: four numbered causes (menopause/estrogen; hormonal imbalance, calcium and vitamin D deficiency; lack of physical activity, aging; poor nutrition and smoking)"
+SQP2627-048-Q20-d1,1,,,cell prints 1+1=2 for whole Q20; first component: Roughage: Indigestible part of food (dietary fibre)
+SQP2627-048-Q20-d2,1,,,"cell prints 1+1=2 for whole Q20; second component: Importance (any one), five bullet points printed"
+SQP2627-048-Q21,1 | 1,,,cell 1+1=2; answer runs onto p2 top: 1. Changes in senses with advancing age; bullets Decline in vision and hearing; Reduced taste and smell; Slower response to stimuli; then explanatory paragraph. Only one numbered head printed; no per-line marks
+SQP2627-048-Q22,2,,,"one cell 2, no split printed; What is PRICE? P-Protection, R-Rest, I-Ice, C-Compression, E-Elevation"
+SQP2627-048-Q23,2,,,"one cell 2, no split printed; four bullets (over-dependence on rewards; external pressure; rewards shift focus; loss of self-satisfaction)"
+SQP2627-048-Q24,1 | 1,,,cell 1+1=2; five bullets: Plank; Wall push; Static shoulder press; Holding dumbbells without movement; Isometric push-up hold (last bullets continue in p2 bottom band)
+SQP2627-048-Q25-d1,2,,,cell prints 2+1=3 for whole Q25; first component: points 1-4 why league is best method to judge strongest team
+SQP2627-048-Q25-d2,1,,2 points (win); 1 point (draw); 0 points (loss),cell 2+1=3; second component: winner declared using British Method (point system); team with maximum points declared winner
+SQP2627-048-Q26-d1,1,,,cell prints 1+2=3 for whole Q26; first component: Scoliosis definition (lateral or sideways curvature of the spine)
+SQP2627-048-Q26-d2,2,,,"cell 1+2=3; second component: Causes (a) Birth defect (b) Lifting of weight towards one side in routine (c) Arthritis, Paralysis or Rickets (d) Cerebral palsy and muscular dystrophy"
+SQP2627-048-Q27-d1,UNK,,,"scheme prints one undivided cell 3 for whole Q27, no component split; share of this demand not printed. Printed: Meaning: Participation of all, including CWSN; Need: Equality, social integration; Implementation: Modified rules; Adapted equipment; Inclusive programs"
+SQP2627-048-Q27-d2,UNK,,,"scheme prints one undivided cell 3 for whole Q27, no component split; share of this demand not printed"
+SQP2627-048-Q28-d1,1,,,cell prints 1+2=3 for whole Q28 (p3); first component: Proteins: Body-building nutrients
+SQP2627-048-Q28-d2,2,,~1 g/kg body weight,cell 1+2=3; second component: Functions (any two): Growth and repair; Muscle development; Enzyme formation. 'Daily requirement: ~1 g/kg body weight' printed after the functions with no mark of its own
+SQP2627-048-Q29,3,,,"one cell 3, no split printed; Advantages of Friction e.g. Gymnastics, Weightlifting, Badminton (three examples)"
+SQP2627-048-Q30-d1,UNK,,,"scheme prints one undivided cell 3 for whole Q30, no component split; Self-esteem: Feeling of self-worth"
+SQP2627-048-Q30-d2,UNK,,,"scheme prints one undivided cell 3 for whole Q30, no component split; Enhancement: Success in sports; Social interaction; Confidence building; Peer recognition"
+SQP2627-048-Q31-i,1,A,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; (i) (A) Single Knockout
+SQP2627-048-Q31-ii,1,B,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; (ii) (B) N-1 (formula as printed)
+SQP2627-048-Q31-iii,1,A,42,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; (iii) (A) 42
+SQP2627-048-Q31A-iv,1,C,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; (iv) (C) Elimination
+SQP2627-048-Q31B-iv,1,C,12,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; OR alternative of (iv): (C) 12
+SQP2627-048-Q31-i-VI,1,C,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; under the heading (VISUALLY IMPAIRED): (i) (C) Seeding
+SQP2627-048-Q31-ii-VI,1,A,6,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; under the heading (VISUALLY IMPAIRED): (ii) (A) 6
+SQP2627-048-Q31-iii-VI,1,A,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; under the heading (VISUALLY IMPAIRED): (iii) (A) (NB+1)/2 (formula as printed)
+SQP2627-048-Q31A-iv-VI,1,A,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; under the heading (VISUALLY IMPAIRED): (iv) (A) Knockout
+SQP2627-048-Q31B-iv-VI,1,C,,cell prints 1x4=4 for whole Q31 case; 1 per sub-part; under the heading (VISUALLY IMPAIRED): OR alternative of (iv): (C) Round Robin Tournament
+SQP2627-048-Q32-a,1,,,"cell prints 1x4=4 for whole Q32; 1 per sub-part; answer lines are unlabelled, assigned a-d by printed order; line 1: IPC: International Paralympic Committee"
+SQP2627-048-Q32-b,1,,,"cell prints 1x4=4 for whole Q32; 1 per sub-part; answer lines are unlabelled, assigned a-d by printed order; line 2: Name reason: Started for paraplegic athletes"
+SQP2627-048-Q32-c,1,,,"cell prints 1x4=4 for whole Q32; 1 per sub-part; answer lines are unlabelled, assigned a-d by printed order; line 3: Governing body: IPC"
+SQP2627-048-Q32-d,1,,1989,"cell prints 1x4=4 for whole Q32; 1 per sub-part; answer lines are unlabelled, assigned a-d by printed order; line 4: Formed: 1989"
+SQP2627-048-Q33-a,1,b,,"cell prints 1x4=4 for whole Q33; 1 per sub-part; answers numbered 1-4, assigned a-d by printed order; 1. (b) Sprain - overstretching or tearing of ligaments around a joint (option letter printed lowercase '(b)')"
+SQP2627-048-Q33-b,1,,,"cell prints 1x4=4 for whole Q33; 1 per sub-part; answers numbered 1-4, assigned a-d by printed order; 2. R.I.C.E. Method: R-Rest, I-Ice (p3), C-Compression, E-Elevation (continues on p4 top)"
+SQP2627-048-Q33-c,1,,,"cell prints 1x4=4 for whole Q33; 1 per sub-part; answers numbered 1-4, assigned a-d by printed order; 3. Difference: Sprain - Ligament injury; Strain - Muscle or tendon injury (p4)"
+SQP2627-048-Q33-d,1,,,"cell prints 1x4=4 for whole Q33; 1 per sub-part; answers numbered 1-4, assigned a-d by printed order; 4. Preventive Measures: warm-up and stretching; footwear and protective gear; OR Possible Effects: chronic pain, joint instability, ligament tear, or repeated injuries (p4)"
+SQP2627-048-Q33-1-VI,UNK,,,scheme prints no VISUALLY IMPAIRED answer for Q33 (pp3-4 read); only answers 1-4 of the main version under cell 1x4=4; none of its own for VI
+SQP2627-048-Q33-2-VI,UNK,,,scheme prints no VISUALLY IMPAIRED answer for Q33 (pp3-4 read); only answers 1-4 of the main version under cell 1x4=4; none of its own for VI
+SQP2627-048-Q33-3-VI,UNK,,,scheme prints no VISUALLY IMPAIRED answer for Q33 (pp3-4 read); only answers 1-4 of the main version under cell 1x4=4; none of its own for VI
+SQP2627-048-Q33-4-VI,UNK,,,scheme prints no VISUALLY IMPAIRED answer for Q33 (pp3-4 read); only answers 1-4 of the main version under cell 1x4=4; none of its own for VI
+SQP2627-048-Q34-d1,2,,,"cell prints '2+1+2-' over '=5' (sic, stray hyphen) for whole Q34 (p4); components 2, 1, 2 by printed order; first component: Diabetes Mellitus definition (insulin; hyperglycaemia); Type 1 Diabetes, Type 2 Diabetes printed with no mark of their own"
+SQP2627-048-Q34-d2,1,,,"cell prints '2+1+2-' over '=5' (sic, stray hyphen) for whole Q34 (p4); components 2, 1, 2 by printed order; second component; body prints 'Diagram - 1 mark'"
+SQP2627-048-Q34-d3,2,,,"cell prints '2+1+2-' over '=5' (sic, stray hyphen) for whole Q34 (p4); components 2, 1, 2 by printed order; third component; body prints 'Benefits - any four': Controls diabetes; Improves digestion; Improves posture; Strengthens muscles; Reduces stress"
+SQP2627-048-Q35-d1,1,,,cell prints '1+2+2=' over '5' for whole Q35 (p4); first component: list Forward Roll; Backward Roll; Jumping Half Turn; Jumping Full Turn
+SQP2627-048-Q35-d2,2,,180 degrees,"cell prints '1+2+2=' over '5' for whole Q35 (p4); second component: (a) Jumping Half Turn, four bullets plus Purpose / importance"
+SQP2627-048-Q35-d3,2,,360 degrees,"cell prints '1+2+2=' over '5' for whole Q35 (p4); third component: (b) Jumping Full Turn, printed on p5 top, four bullets plus Purpose / importance"
+SQP2627-048-Q36-d1,1,,,cell prints 1+4=5 for whole Q36 (p5); first component: sports training cycle definition
+SQP2627-048-Q36-d2,4,,one week (5–7 days); 3 to 6 weeks; one full season or one year,"cell 1+4=5; second component: 1. Micro Cycle, 2. Meso Cycle, 3. Macro Cycle, four bullets each, no marks per cycle printed"
+SQP2627-048-Q37-d1,2,,,cell prints 2+3=5 for whole Q37 (p5); first component: projectile definition
+SQP2627-048-Q37-d2,3,,,cell 2+3=5; second component: Factors - Explain any three: Angle of projection; Velocity; Height of release; Gravity; Air resistance

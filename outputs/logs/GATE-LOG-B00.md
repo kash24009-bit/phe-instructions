@@ -157,3 +157,8 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: PHE-VAULT-B00-20261214-0714-684r.json
+
+## 2026-12-14T07:15:13Z | checkpoint | B0 year check of the sample paper done (two rounds)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B00-20261214-0715-684r.json

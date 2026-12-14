@@ -1,0 +1,21 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2627-048-Q04,numbers,,40 55 70 80,"only in the checker's reading: ['40', '55', '70', '80']; only in the vault: -",vault right
+SQP2627-048-Q10,numbers,,100 6,"only in the checker's reading: ['100', '6']; only in the vault: -",vault right
+SQP2627-048-Q16,options,"ARSET: A) A is true, but R is false | B) A is false, but R is true | C) Both A and R are true and R is the correct explanation of A | D) Both A and R are true, but R is not the correct explanation of A","A) (A) is false, but (R) is true. | B) A) is true, but (R) is false | C) Both (A) and (R) are true and (R) is the correct explanation of (A). | D) Both (A) and (R) are true, but (R) is not the correct explanation of (A).","options differ at A, B",vault right
+SQP2627-048-Q31-ii-VI,numbers,58,12 58 6 7 9,"only in the checker's reading: ['12', '6', '7', '9']; only in the vault: -",vault right
+SQP2627-048-Q31-iii,numbers,7,42 45 54 58 7,"only in the checker's reading: ['42', '45', '54', '58']; only in the vault: -",vault right
+SQP2627-048-Q31-iii-VI,numbers,,1 2,"only in the checker's reading: ['1', '2']; only in the vault: -",vault right
+SQP2627-048-Q33-1-VI,numbers,1 100,100,only in the checker's reading: -; only in the vault: ['1'],vault right
+SQP2627-048-Q33-2-VI,numbers,100 2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+SQP2627-048-Q33-3-VI,numbers,100 3,,only in the checker's reading: -; only in the vault: ['3'],vault right
+SQP2627-048-Q33-4-VI,numbers,100 4,,only in the checker's reading: -; only in the vault: ['4'],vault right
+SQP2627-048-Q27-d1,step_marks,1,?,scoring-line marks differ,vault right
+SQP2627-048-Q27-d2,step_marks,2,?,scoring-line marks differ,vault right
+SQP2627-048-Q29,step_marks,1 | 1 | 1,3,scoring-line marks differ,vault right
+SQP2627-048-Q30-d1,step_marks,1,?,scoring-line marks differ,vault right
+SQP2627-048-Q30-d2,step_marks,2,?,scoring-line marks differ,vault right
+SQP2627-048-Q33-a,key,,B,answer keys differ,vault right
+SQP2627-048-Q33-1-VI,step_marks,0,?,scoring-line marks differ,vault right
+SQP2627-048-Q33-2-VI,step_marks,0,?,scoring-line marks differ,vault right
+SQP2627-048-Q33-3-VI,step_marks,0,?,scoring-line marks differ,vault right
+SQP2627-048-Q33-4-VI,step_marks,0,?,scoring-line marks differ,vault right

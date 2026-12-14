@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T07:14:46Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T07:15:13Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B00-20261214-0714-684r.json](vault/PHE-VAULT-B00-20261214-0714-684r.json) · 684 rows in all
+- Newest vault: [PHE-VAULT-B00-20261214-0715-684r.json](vault/PHE-VAULT-B00-20261214-0715-684r.json) · 684 rows in all
 - Checks: 16/16 pass
 
 Status - batch 0 · 187 question rows saved · years closed: none yet
@@ -17,7 +17,6 @@ Next (my work, in order)
 - Y2026 S5 papers with no scheme (2026C-757): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- B0 YC year check of the sample paper's rows (Y§11, year 2027)
 
 Optional (yours)
 - Nothing needed right now.
@@ -31,6 +30,7 @@ Optional (yours)
 
 ## Reports
 - [PHE-YEARCHECK-2026.md](reports/PHE-YEARCHECK-2026.md)
+- [PHE-YEARCHECK-2027-SQP2627-048.md](reports/PHE-YEARCHECK-2027-SQP2627-048.md)
 - [PHE-YEARCHECK-2027.md](reports/PHE-YEARCHECK-2027.md)
 
 ## Gate logs (every save, every double-read decision)
