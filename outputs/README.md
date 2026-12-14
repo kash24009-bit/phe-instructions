@@ -1,11 +1,11 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T08:02:55Z · batch B01.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T08:07:41Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B01-20261214-0802-1005r.json](vault/PHE-VAULT-B01-20261214-0802-1005r.json) · 1005 rows in all
+- Newest vault: [PHE-VAULT-B03-20261214-0807-1033r.json](vault/PHE-VAULT-B03-20261214-0807-1033r.json) · 1033 rows in all
 - Checks: 16/16 pass
 
-Status - batch 1 · 307 question rows saved · years closed: none yet
+Status - batch 3 · 307 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -21,6 +21,7 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 papers with no scheme (2025C-75S): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 6 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -44,3 +45,4 @@ Optional (yours)
 - [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
 - [GATE-LOG-B01-superseded-2025-start.md](logs/GATE-LOG-B01-superseded-2025-start.md)
 - [GATE-LOG-B01.md](logs/GATE-LOG-B01.md)
+- [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
