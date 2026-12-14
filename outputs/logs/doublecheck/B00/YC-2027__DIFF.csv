@@ -1,0 +1,7 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2627-048-Q31-extra,missing-part,,"MISSING: Q31 printed sub-part (iii) p6 (""If 7 teams participate in a double league tournament such as in IPL..."", options 42 | 45 | 54 | 58) and the alternative ""(For Visually Impaired Candidates Only)"" p6-p7 with its own passage, (i)-(iv) and an OR on (iv) are not in the skeleton (may be sampled out)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-048-Q33-extra,missing-part,,"MISSING: Q33 printed sub-parts (b), (c), (d) p7 and the alternative ""(Question for candidates with visual impairment)"" p8 (Ramesh passage, sub-parts 1.-4.) are not in the skeleton (may be sampled out)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-048-Q26-d1,step_marks,1,1 | 2,scoring-line marks differ,vault right
+SQP2627-048-Q20-d1,step_marks,1,1 | 1,scoring-line marks differ,vault right
+SQP2627-048-Q34-d1,step_marks,2,2 | 1 | 2,scoring-line marks differ,vault right
+SQP2627-048-Q35-d2,step_marks,2,1 | 2 | 2,scoring-line marks differ,vault right

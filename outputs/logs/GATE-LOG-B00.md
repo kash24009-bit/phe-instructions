@@ -150,3 +150,10 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: PHE-VAULT-B00-20261214-0659-679r.json
+
+## 2026-12-14T07:14:46Z | FIX-3 | OTHER | GATE PASS
+- part files: ERRATA 5
+- merged 5 row(s) into l1/ERRATA.csv · now 51
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHE-VAULT-B00-20261214-0714-684r.json
