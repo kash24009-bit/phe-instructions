@@ -114,3 +114,17 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: open line added
 - pack: PHE-VAULT-B00-20261214-0637-507r.json
+
+## 2026-12-14T06:44:49Z | SQP2627-048 | S3 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 5, INSTANCES 69, FIGURES 10, FORMULAE 5
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 3
+- merged 5 row(s) into l1/CASES.csv · now 12
+- merged 69 row(s) into l1/INSTANCES.csv · now 187
+- merged 10 row(s) into l1/FIGURES.csv · now 17
+- merged 5 row(s) into l1/FORMULAE.csv · now 13
+- check-paper: PASS · SQP2627-048 · attempt B any 5, C any 5, E any 3; 37/37 questions · total 70/70
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B00-041: NEW -> IN-PROGRESS
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B00-20261214-0644-598r.json
