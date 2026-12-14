@@ -1,11 +1,11 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:08:53Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:15:01Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B00-20261214-0508-149r.json](vault/PHE-VAULT-B00-20261214-0508-149r.json) · 149 rows in all
+- Newest vault: [PHE-VAULT-B00-20261214-0515-225r.json](vault/PHE-VAULT-B00-20261214-0515-225r.json) · 225 rows in all
 - Checks: 16/16 pass
 
-Status - batch 0 · 0 question rows saved · years closed: none yet
+Status - batch 0 · 61 question rows saved · years closed: none yet
 
 Done
 - Nothing mined yet.
@@ -14,12 +14,12 @@ Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
 - Y2026 S2a constants saved for every paper that prints them (instructions pages)
 - Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2026 S3 2026-75 ledger (origin of series 75)
 - Y2026 S3 2026C-757 ledger (origin of series 75/7, compartment)
 - Y2026 S5 scheme 75 (Physical Education\Physical Edu_048_Eng_Final.pdf)
 - Y2026 S5 scheme 75/75/7 (PHYSICAL_EDUCATION\Marking_Scheme_Eng.pdf)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHE-08 Y§11)
-- 6 received file(s) waiting to be mined.
+- Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 5 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -27,6 +27,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2026-75 | 75 | MAIN | 61 | 61 | 0 | 5 | 4 | 0 |
 
 ## Reports
 - none yet
