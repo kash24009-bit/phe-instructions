@@ -1,0 +1,44 @@
+instance_id,field,part_value,check_value,detail,resolved
+2026C-757-Q08-extra,missing-part,,"MISSING: Q8 MCQ, p7 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q09-extra,missing-part,,"MISSING: Q9 MCQ, p7 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q10-extra,missing-part,,"MISSING: Q10 MCQ, p7 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q11-extra,missing-part,,"MISSING: Q11 assertion-reason, p7 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q12-extra,missing-part,,"MISSING: Q12 MCQ, p9 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q14-extra,missing-part,,"MISSING: Q14 MCQ, p9 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q15-extra,missing-part,,"MISSING: Q15 MCQ, p9 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q16-extra,missing-part,,"MISSING: Q16 MCQ, p9 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q17-extra,missing-part,,"MISSING: Q17 MCQ, p9 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q25-extra,missing-part,,"MISSING: Q25, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q26-extra,missing-part,,"MISSING: Q26, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q27-extra,missing-part,,"MISSING: Q27 (two demands, 1+2=3), p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q28-extra,missing-part,,"MISSING: Q28-d1 ""Enlist micronutrients."", p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q29-extra,missing-part,,"MISSING: Q29-d2 ""explain any two types of goal setting"", p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q30-extra,missing-part,,"MISSING: Q30 (Kapalbhati, 1+1/2x4=3), p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q31-extra,missing-part,,"MISSING: Q31 case passage and sub-parts (i), (ii) on p13, (iv) on p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026C-757-Q32-extra,missing-part,,"MISSING: Q32 sub-parts (ii), (iii) on p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q01-extra,missing-part,,"MISSING: Q1 MCQ, p3 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q03-extra,missing-part,,"MISSING: Q3 MCQ, p3 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q06-extra,missing-part,,"MISSING: Q6 MCQ with an asana figure, and its VI alternative ""(For Visually Impaired Candidates Only)"" MCQ, p5 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q17-extra,missing-part,,"MISSING: Q17 MCQ, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q18-extra,missing-part,,"MISSING: Q18 MCQ, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q19-extra,missing-part,,"MISSING: Q19, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q20-extra,missing-part,,"MISSING: Q20 (0.5 x 4 = 2), p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q21-extra,missing-part,,"MISSING: Q21, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q22-extra,missing-part,,"MISSING: Q22, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q23-extra,missing-part,,"MISSING: Q23 parts (a), (b) (1 + 1 = 2), p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q24-extra,missing-part,,"MISSING: Q24-d1 talent selection, p13 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q25-extra,missing-part,,"MISSING: Q25 (1.5 + 1.5 = 3), p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q26-extra,missing-part,,"MISSING: Q26, p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q27-extra,missing-part,,"MISSING: Q27 (1 + 2 = 3), p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q28-extra,missing-part,,"MISSING: Q28 (1 x 3 = 3), p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q29-extra,missing-part,,"MISSING: Q29 (1 x 3 = 3), p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q30-extra,missing-part,,"MISSING: Q30 (1 x 3 = 3), p15 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q31-extra,missing-part,,"MISSING: Q31-i on p15; Q31B-iv (OR, no options) on p17; VI alternative case (Kabaddi, Keshav) with (i), (ii), (iii) and OR (iii), (iv) on p17, VI (iv) shows no options on p17 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q32-extra,missing-part,,"MISSING: Q32 sub-parts (i), (iii), (iv) on p19 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q33-extra,missing-part,,"MISSING: Q33A-iii (first (iii), before OR), p21 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q34-extra,missing-part,,"MISSING: Q34 (2 + 3 = 5), p23 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q35-extra,missing-part,,"MISSING: Q35-d1 strength test, p23 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q36-extra,missing-part,,"MISSING: Q36 (1 + 4 = 5), p23 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q37-extra,missing-part,,"MISSING: Q37 (1 + 2 + 2 = 5), p23 (not in this sample skeleton)",the checker saw a printed part the vault lacks,not_a_part
+2026-75-Q33-ii,options,A) Because she is not interested in studies. | B) Because her tacher (sic) is not supportive | C) Because other students hesitate to interact with her. | D) Due to lack of physical fitness.,A) Because she is not interested in studies. | B) Because her tacher is not supportive | C) Because other students hesitate to interact with her. | D) Due to lack of physical fitness.,options differ at B,vault right
+2026C-757-Q18-VI,step_marks,0,1,scoring-line marks differ,vault right

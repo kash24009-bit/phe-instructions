@@ -1,0 +1,13 @@
+instance_id,q_no,side,part,section,q_type,has_figure,case_id,vi_alt,file_id,source_page,why
+SQP2627-048-Q06,6,,,A,MCQ,n,,,FL-0ffebd29eb,2,sample
+SQP2627-048-Q12,12,,,A,MCQ,n,,,FL-0ffebd29eb,3,sample
+SQP2627-048-Q19-d1,19,,d1,B,DEF,n,,,FL-0ffebd29eb,4,sample
+SQP2627-048-Q21,21,,,B,PRD,n,,,FL-0ffebd29eb,4,sample
+SQP2627-048-Q23,23,,,B,CON,n,,,FL-0ffebd29eb,4,sample
+SQP2627-048-Q26-d1,26,,d1,C,DEF,n,,,FL-0ffebd29eb,4,sample
+SQP2627-048-Q30-d2,30,,d2,C,CON,n,,,FL-0ffebd29eb,5,sample
+SQP2627-048-Q31-i,31,,i,D,MCQ,y,CS-SQP2627-048-Q31,,FL-0ffebd29eb,5,text-layer
+SQP2627-048-Q31-ii,31,,ii,D,MCQ,y,CS-SQP2627-048-Q31,,FL-0ffebd29eb,6,text-layer
+SQP2627-048-Q31A-iv,31,A,iv,D,MCQ,y,CS-SQP2627-048-Q31,,FL-0ffebd29eb,6,text-layer
+SQP2627-048-Q31B-iv,31,B,iv,D,MCQ,y,CS-SQP2627-048-Q31,,FL-0ffebd29eb,6,text-layer
+SQP2627-048-Q33-a,33,,a,D,APP,y,CS-SQP2627-048-Q33,,FL-0ffebd29eb,7,direction
