@@ -1,5 +1,5 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T06:37:47Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T06:37:48Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [PHE-VAULT-B00-20261214-0637-507r.json](vault/PHE-VAULT-B00-20261214-0637-507r.json) · 507 rows in all
@@ -18,6 +18,7 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - B0 S2a constants of the 2026-27 sample paper
 - B0 S3 SQP2627-048 ledger with its BLUEPRINTS row
+- B0 S5 SQP2627-048 scheme
 - 2 received file(s) waiting to be mined.
 
 Optional (yours)
