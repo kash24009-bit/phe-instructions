@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:04:22Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T05:08:48Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B00-20261214-0504-122r.json](vault/PHE-VAULT-B00-20261214-0504-122r.json) · 122 rows in all
+- Newest vault: [PHE-VAULT-B00-20261214-0508-149r.json](vault/PHE-VAULT-B00-20261214-0508-149r.json) · 149 rows in all
 - Checks: 16/16 pass
 
 Status - batch 0 · 0 question rows saved · years closed: none yet
