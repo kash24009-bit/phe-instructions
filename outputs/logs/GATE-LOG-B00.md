@@ -143,3 +143,10 @@ Every line below was written by phe_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B00-20261214-0650-675r.json
+
+## 2026-12-14T06:59:10Z | FIX-2 | OTHER | GATE PASS
+- part files: ERRATA 4
+- merged 4 row(s) into l1/ERRATA.csv · now 46
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHE-VAULT-B00-20261214-0659-679r.json
