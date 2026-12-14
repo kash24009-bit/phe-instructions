@@ -60,3 +60,13 @@ Every line below was written by phe_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B01-20261214-0749-934r.json
+
+## 2026-12-14T07:54:39Z | 2025C-75S | S5 | GATE PASS
+- part files: FORMULAE 2, STEP-AWARDS 67, ERRATA 2
+- merged 2 row(s) into l1/FORMULAE.csv · now 32
+- merged 67 row(s) into l1/STEP-AWARDS.csv · now 413
+- merged 2 row(s) into l1/ERRATA.csv · now 74
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B01-20261214-0754-1005r.json
