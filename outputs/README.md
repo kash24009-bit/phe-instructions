@@ -17,6 +17,7 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - B0 S2a constants of the 2026-27 sample paper
+- B0 S3 SQP2627-048 ledger with its BLUEPRINTS row
 - 2 received file(s) waiting to be mined.
 
 Optional (yours)
