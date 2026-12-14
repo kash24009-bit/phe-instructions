@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T07:54:39Z · batch B01.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T08:02:55Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B01-20261214-0754-1005r.json](vault/PHE-VAULT-B01-20261214-0754-1005r.json) · 1005 rows in all
+- Newest vault: [PHE-VAULT-B01-20261214-0802-1005r.json](vault/PHE-VAULT-B01-20261214-0802-1005r.json) · 1005 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 307 question rows saved · years closed: none yet
@@ -18,9 +18,9 @@ Next (my work, in order)
 - Y2026 S5 papers with no scheme (2026C-757): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHE-08 Y§11)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 papers with no scheme (2025C-75S): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 
 Optional (yours)
 - Nothing needed right now.
@@ -35,6 +35,7 @@ Optional (yours)
 | SQP2627-048 | 048 | SQP | 69 | 69 | 0 | 10 | 8 | 73 |
 
 ## Reports
+- [PHE-YEARCHECK-2025.md](reports/PHE-YEARCHECK-2025.md)
 - [PHE-YEARCHECK-2026.md](reports/PHE-YEARCHECK-2026.md)
 - [PHE-YEARCHECK-2027-SQP2627-048.md](reports/PHE-YEARCHECK-2027-SQP2627-048.md)
 - [PHE-YEARCHECK-2027.md](reports/PHE-YEARCHECK-2027.md)
