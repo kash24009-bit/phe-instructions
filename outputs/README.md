@@ -1,5 +1,5 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T06:44:49Z · batch B00.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-14T06:44:52Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [PHE-VAULT-B00-20261214-0644-598r.json](vault/PHE-VAULT-B00-20261214-0644-598r.json) · 598 rows in all
@@ -16,7 +16,6 @@ Next (my work, in order)
 - Y2026 S5 papers with no scheme (2026C-757): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- B0 S2a constants of the 2026-27 sample paper
 - B0 S5 SQP2627-048 scheme
 - B0 YC year check of the sample paper's rows (Y§11, year 2027)
 - 1 received file(s) waiting to be mined.
