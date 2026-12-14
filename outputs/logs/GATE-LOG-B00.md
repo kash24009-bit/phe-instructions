@@ -8,3 +8,7 @@ Every line below was written by phe_gate.py from the data, never typed.
 ## 2026-12-14T05:03:21Z | checkpoint | B0 inventory: 6 new 2026 documents (2 papers, 4 schemes)
 - validate: 16/16 checks pass
 - pack: PHE-VAULT-B00-20261214-0503-122r.json
+
+## 2026-12-14T05:04:21Z | checkpoint | kit 2026-12-14b: resolve_doc checks sha256 (same-name ZIP members, Q-001)
+- validate: 16/16 checks pass
+- pack: PHE-VAULT-B00-20261214-0504-122r.json
