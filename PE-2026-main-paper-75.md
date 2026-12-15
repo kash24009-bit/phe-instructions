@@ -183,7 +183,7 @@ Answer (marking scheme):
 
 ---
 
-**Q11** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q11** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sport · MCQ
 
 Which of the following is the long-term effect of exercise on the respiratory system ?
 
@@ -253,7 +253,7 @@ Answer (marking scheme):
 
 ---
 
-**Q16** · Section A · 1 mark(s) · Ch X11  · MCQ
+**Q16** · Section A · 1 mark(s) · Ch 09 Psychology and Sports · MCQ
 
 Shweta is over-stressed and anxious as she is preparing for her 'NEET' exam. Which of the following is a suitable reason for her to exercise ?
 
@@ -462,7 +462,7 @@ Answer (marking scheme):
 
 ---
 
-**Q29** · Section C · 3 mark(s) · Ch 07 Physiology and Injuries in Sports · CON
+**Q29** · Section C · 3 mark(s) · Ch 07 Physiology and Injuries in Sport · CON
 
 Elucidate three physiological changes those occur due to ageing.
 
@@ -644,7 +644,7 @@ Answer (marking scheme):
 
 > Two football players are hurt in a collision: one has a painful swollen ankle, the other a collection of blood outside a blood vessel on the forehead. The sub-parts ask the injury types and a fracture name.
 
-**Q32 (i)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q32 (i)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 Rohan, a 16-year-old student, got injured after colliding with Sachin during a football match. He was having unbearable pain in his ankle, and it was swollen. The coach noticed a collection of blood outside the blood vessel on Sachin's forehead, too. He immediately gave first aid to both and rushed them to the hospital. Answer the following questions based on the above case and your prior knowledge : (i) What type of injury did Rohan suffer ?
 
@@ -660,7 +660,7 @@ Answer (marking scheme):
 
 ---
 
-**Q32 (ii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q32 (ii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 (ii) Sachin had __________ on his forehead.
 
@@ -676,7 +676,7 @@ Answer (marking scheme):
 
 ---
 
-**Q32 (iii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q32 (iii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 (iii) If Sachin suffered abrasion during the injury, which of the following symptoms would he have ?
 
@@ -692,7 +692,7 @@ Answer (marking scheme):
 
 ---
 
-**Q32 (iv)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q32 (iv)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 (iv) A fracture in a soft bone, in which the bone bends, is known as _____
 

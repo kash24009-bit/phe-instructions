@@ -162,7 +162,7 @@ Answer (marking scheme):
 
 ---
 
-**Q11** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q11** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sport · MCQ
 
 Which of the following is an effect of exercise on muscular system?
 
@@ -178,7 +178,7 @@ Answer (marking scheme):
 
 ---
 
-**Q12** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q12** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sport · MCQ
 
 Overstretching of the ligaments near the joints is known as ________.
 
@@ -210,7 +210,7 @@ Answer (marking scheme):
 
 ---
 
-**Q14** · Section A · 1 mark(s) · Ch 08 Biomechanics and Sports · MCQ
+**Q14** · Section A · 1 mark(s) · Ch X11  · MCQ
 
 Biomechanics deals with which of the following?
 
@@ -226,7 +226,7 @@ Answer (marking scheme):
 
 ---
 
-**Q15** · Section A · 1 mark(s) · Ch 09 Psychology and Sports · MCQ
+**Q15** · Section A · 1 mark(s) · Ch X11  · MCQ
 
 Psychology deals with -.
 
@@ -253,7 +253,7 @@ Answer (marking scheme):
 
 ---
 
-**Q17** · Section A · 1 mark(s) · Ch 10 Training in Sports · MCQ
+**Q17** · Section A · 1 mark(s) · Ch X11  · MCQ
 
 Two major components of load are _____.
 
@@ -329,7 +329,7 @@ Answer (marking scheme):
 
 ---
 
-**Q21** · Section B · 2 mark(s) · Ch 07 Physiology and Injuries in Sports · PRD
+**Q21** · Section B · 2 mark(s) · Ch 07 Physiology and Injuries in Sport · PRD
 
 What changes come in our senses with advancing age?
 
@@ -341,7 +341,7 @@ Answer (marking scheme):
 
 ---
 
-**Q22** · Section B · 2 mark(s) · Ch 07 Physiology and Injuries in Sports · DEF
+**Q22** · Section B · 2 mark(s) · Ch 07 Physiology and Injuries in Sport · DEF
 
 What is PRICE?
 
@@ -540,7 +540,7 @@ Answer (marking scheme):
 
 ---
 
-**Q31 (ii)** · Section D · part of a 4-mark question · Ch 01 Management of Sporting Events · MCQ
+**Q31 (ii)** · Section D · 1 mark(s) · Ch 01 Management of Sporting Events · MCQ
 
 (ii) The formula for number of matches played in the above tournament is-
 
@@ -558,7 +558,7 @@ Answer (marking scheme):
 
 ---
 
-**Q31 (ii)** · Section D · part of a 4-mark question · Ch 01 Management of Sporting Events · MCQ · VI
+**Q31 (ii)** · Section D · 1 mark(s) · Ch 01 Management of Sporting Events · MCQ · VI
 
 (ii) If the number of teams is 58, How many byes will be given?
 
@@ -574,7 +574,7 @@ Answer (marking scheme):
 
 ---
 
-**Q31 (iii)** · Section D · part of a 4-mark question · Ch 01 Management of Sporting Events · MCQ
+**Q31 (iii)** · Section D · 1 mark(s) · Ch 01 Management of Sporting Events · MCQ
 
 (iii) If 7 teams participate in a double league tournament such as in IPL, how many matches will be conducted in the first phase of the league?
 
@@ -624,7 +624,7 @@ Answer (marking scheme):
 
 ---
 
-**Q31 (iv) · side A** · Section D · part of a 4-mark question · Ch 01 Management of Sporting Events · MCQ · OR · VI
+**Q31 (iv) · side A** · Section D · 1 mark(s) · Ch 01 Management of Sporting Events · MCQ · OR · VI
 
 (iv) Which of the following tournaments is the most economical-
 
@@ -726,7 +726,7 @@ Answer (marking scheme):
 
 > For visually impaired candidates only: Ramesh, a school 100m athlete, is injured in winter because of improper warming-up and given first aid. The sub-parts ask about sprain, PRICE, abrasion and warming up.
 
-**Q33 (1)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ · VI
+**Q33 (1)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ · VI
 
 (Question for candidates with visual impairment) Ramesh is an athlete of a school. He is use to do 100m event for his school. He used to do hard work throughout the year to get his best performance. One day he got injured in winter season due to improper warming-up. He has been given first -aid before sent to hospital. 1. Sprain is an injury of _____.
 
@@ -742,7 +742,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (2)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ · VI
+**Q33 (2)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ · VI
 
 2. In PRICE treatment I stands for ______.
 
@@ -758,7 +758,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (3)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ · VI
+**Q33 (3)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ · VI
 
 3. Abrasion is a _____.
 
@@ -774,7 +774,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (4)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ · VI
+**Q33 (4)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ · VI
 
 4. Why warming up is necessary?
 
@@ -794,7 +794,7 @@ Answer (marking scheme):
 
 > Four pictures show first aid for an ankle injury: a pad, ice, a compression bandage and the leg raised. The sub-parts ask the first step for a ligament stretch, elevation, the icing time and the third P of first aid.
 
-**Q33 (a)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · APP
+**Q33 (a)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · APP
 
 In relation to the pictures, answer the following questions: [pictures] (a) While playing in school ground Aman got injured. The injury is stretching in ligaments. What should be the first step to provide him the first aid?
 
@@ -807,7 +807,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (b)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · CON
+**Q33 (b)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · CON
 
 (b) What is the importance of Elevation?
 
@@ -820,7 +820,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (c)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · DEF
+**Q33 (c)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · DEF
 
 (c) What is the duration of application of ice?
 
@@ -833,7 +833,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (d)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · DEF
+**Q33 (d)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · DEF
 
 (d) First aid is focused on what are called 3 'P's, Preserve life, Prevent deterioration and________.
 

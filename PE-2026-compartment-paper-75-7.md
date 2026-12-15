@@ -1,4 +1,4 @@
-# 2026 compartment paper (Q.P. Code 75/7, July 2026)
+# 2026 compartment paper (Q.P. Code 75/7)
 
 - Questions: 37 · total marks: 70 · sections: A:1-18:1;B:19-24:2;C:25-30:3;D:31-33:4;E:34-37:5 · choice rule: B:any5;C:any5;E:any3
 - Source file: Physical_Education.pdf
@@ -21,7 +21,7 @@ Answer (marking scheme):
 
 ---
 
-**Q2** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q2** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sport · MCQ
 
 Increase in tidal volume is an effect of exercise on the _____ system.
 
@@ -103,7 +103,7 @@ Answer (marking scheme):
 
 ---
 
-**Q6** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q6** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sport · MCQ
 
 For 100 m race, percentage of which of the following types of muscle fibres should be high ?
 
@@ -177,13 +177,13 @@ Which test can be administered to test cardiovascular fitness ?
 - D) Partial curl-up
 
 Answer (marking scheme):
-- (C) — 1 mark(s) (scheme p. 3)
+- (C) (sic; the scheme prints '(C) 600 M - Run/Walk', but in the paper 600 m run/walk is option B and option C is 'Sit and reach') — 1 mark(s) (scheme p. 3)
 
 <sub>proof: paper p. 7 · 2026C-757-Q10</sub>
 
 ---
 
-**Q11** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sports · AR
+**Q11** · Section A · 1 mark(s) · Ch 07 Physiology and Injuries in Sport · AR
 
 Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Exercise and a regular cardio-fitness regime have a significant role in preventing various cardiovascular diseases. Reason (R) : Exercise strengthens the heart and improves circulation, which helps lower the risk of heart diseases. In the context of the above two statements, which one of the following is correct ?
 
@@ -700,7 +700,7 @@ Answer (marking scheme):
 
 > Sudhir, a Class 12 student, follows a structured exercise program and gains muscle hypertrophy, stronger tendons and ligaments, more energy stores and less fatigue, inspiring his classmates. The sub-parts ask about these effects of exercise on the muscular system.
 
-**Q33 (i)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q33 (i)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 Sudhir, a Class 12 student, began a structured exercise program to improve his athletic performance. Over time, he experienced muscle hypertrophy, stronger tendons and ligaments, and increased energy due to higher mitochondrial count and myoglobin storage. His endurance improved with enhanced glycogen reserves and fat oxidation. Sudhir also developed better lactic acid tolerance and experienced reduced fatigue. His consistent routine significantly boosted his physical fitness and inspired classmates to stay active. Answer the following questions based on the above case and your prior knowledge : (i) _____ is the term used to describe the increase in muscle size.
 
@@ -716,7 +716,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (ii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q33 (ii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 (ii) Which of the following helps in strengthening ligaments and tendons ?
 
@@ -732,7 +732,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (iii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q33 (iii)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 (iii) Which stored substance provides long-lasting energy during exercise ?
 
@@ -748,7 +748,7 @@ Answer (marking scheme):
 
 ---
 
-**Q33 (iv)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sports · MCQ
+**Q33 (iv)** · Section D · part of a 4-mark question · Ch 07 Physiology and Injuries in Sport · MCQ
 
 (iv) How did Sudhir influence his classmates ?
 
