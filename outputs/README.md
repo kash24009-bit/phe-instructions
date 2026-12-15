@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-15T09:07:32Z · batch B06.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-15T09:08:16Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B06-20261215-0907-2184r.json](vault/PHE-VAULT-B06-20261215-0907-2184r.json) · 2184 rows in all
+- Newest vault: [PHE-VAULT-B06-20261215-0908-2184r.json](vault/PHE-VAULT-B06-20261215-0908-2184r.json) · 2184 rows in all
 - Checks: 16/16 pass
 
 Status - batch 6 · 592 question rows saved · years closed: none yet
@@ -16,7 +16,6 @@ Done
 - 2022: 3 file(s) fully mined
 
 Next (my work, in order)
-- Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S5 papers with no scheme (2026C-757): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -24,6 +23,7 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 papers with no scheme (2025C-75S): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 
 Optional (yours)
 - Nothing needed right now.
