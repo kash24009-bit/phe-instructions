@@ -45,3 +45,12 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B05-20261215-0753-1831r.json
+
+## 2026-12-15T07:59:29Z | T2-2022-75 | S5 | GATE PASS
+- part files: STEP-AWARDS 42, ERRATA 2
+- merged 42 row(s) into l1/STEP-AWARDS.csv · now 792
+- merged 2 row(s) into l1/ERRATA.csv · now 178
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B05-20261215-0759-1875r.json
