@@ -26,3 +26,17 @@ Every line below was written by phe_gate.py from the data, never typed.
 - status erratum ER-B04-036: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B04-20261215-0705-1471r.json
+
+## 2026-12-15T07:13:10Z | 2023-75 | S3 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 3, INSTANCES 60, FIGURES 7, FORMULAE 5
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 9
+- merged 3 row(s) into l1/CASES.csv · now 32
+- merged 60 row(s) into l1/INSTANCES.csv · now 542
+- merged 7 row(s) into l1/FIGURES.csv · now 53
+- merged 5 row(s) into l1/FORMULAE.csv · now 60
+- check-paper: PASS · 2023-75 · attempt B any 5, C any 5, E any 3; 37/37 questions · total 70/70
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B04-037: NEW -> IN-PROGRESS
+- PROGRESS: line ticked
+- pack: PHE-VAULT-B04-20261215-0713-1548r.json
