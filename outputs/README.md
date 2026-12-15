@@ -1,8 +1,8 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-15T07:59:29Z · batch B05.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-15T08:02:41Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B05-20261215-0759-1875r.json](vault/PHE-VAULT-B05-20261215-0759-1875r.json) · 1875 rows in all
+- Newest vault: [PHE-VAULT-B05-20261215-0802-1930r.json](vault/PHE-VAULT-B05-20261215-0802-1930r.json) · 1930 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 592 question rows saved · years closed: none yet
@@ -13,7 +13,7 @@ Done
 - 2025: 4 file(s) fully mined
 - 2024: 4 file(s) fully mined
 - 2023: 4 file(s) fully mined
-- 2022: 2 file(s) fully mined
+- 2022: 3 file(s) fully mined
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
@@ -24,7 +24,6 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 papers with no scheme (2025C-75S): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 1 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -42,7 +41,7 @@ Optional (yours)
 | 2026C-757 | 75/7 | COMPT | 57 | 57 | 0 | 2 | 2 | 103 |
 | SQP2627-048 | 048 | SQP | 69 | 69 | 0 | 10 | 8 | 73 |
 | T2-2022-75 | 75 | MAIN | 25 | 25 | 0 | 2 | 0 | 42 |
-| T2-2022C-75 | 75 | COMPT | 25 | 25 | 0 | 0 | 0 | 0 |
+| T2-2022C-75 | 75 | COMPT | 25 | 25 | 0 | 0 | 0 | 54 |
 
 ## Reports
 - [PHE-YEARCHECK-2023.md](reports/PHE-YEARCHECK-2023.md)
