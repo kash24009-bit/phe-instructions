@@ -1,11 +1,11 @@
 # Physical Education (048) PYQ mining · dashboard
-*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-15T06:58:44Z · batch B04.*
+*Rewritten by phe_gate.py at every save, from the vault itself. Updated 2026-12-15T07:05:20Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [PHE-VAULT-B04-20261215-0658-1389r.json](vault/PHE-VAULT-B04-20261215-0658-1389r.json) · 1389 rows in all
+- Newest vault: [PHE-VAULT-B04-20261215-0705-1471r.json](vault/PHE-VAULT-B04-20261215-0705-1471r.json) · 1471 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 421 question rows saved · years closed: none yet
+Status - batch 4 · 482 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -22,7 +22,7 @@ Next (my work, in order)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; PHE-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 papers with no scheme (2025C-75S): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 6 received file(s) waiting to be mined.
+- 5 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -30,6 +30,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2023C-75 | 75 | COMPT | 61 | 61 | 0 | 7 | 9 | 0 |
 | 2024-75 | 75 | MAIN | 57 | 57 | 0 | 7 | 9 | 80 |
 | 2024C-75S | 75/S | COMPT | 57 | 57 | 0 | 8 | 5 | 77 |
 | 2025-75 | 75 | MAIN | 62 | 62 | 0 | 4 | 10 | 72 |
