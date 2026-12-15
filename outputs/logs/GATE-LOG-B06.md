@@ -23,3 +23,7 @@ Every line below was written by phe_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: PHE-VAULT-B06-20261215-0908-2184r.json
+
+## 2026-12-15T09:08:32Z | checkpoint | PHE-03 addendum W-B06-2: counts corrected (50 UNK and 1 X11 at B05, by the kit)
+- validate: 16/16 checks pass
+- pack: PHE-VAULT-B06-20261215-0908-2184r.json
