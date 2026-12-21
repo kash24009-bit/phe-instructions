@@ -1,0 +1,5 @@
+instance_id,q_no,side,part,section,q_type,has_figure,case_id,vi_alt,file_id,source_page,why
+T2-2022C-75-Q16-d2,16,,d2,C,CON,n,,,FL-102ceee303,5,sample
+T2-2022C-75-Q18-d2,18,,d2,C,CON,n,,,FL-102ceee303,5,sample
+T2-2022-75-Q12-VI,12,,,B,CON,n,,y,FL-780f801bc9,5,sample
+T2-2022-75-Q16,16,,,C,PRD,n,,,FL-780f801bc9,7,sample

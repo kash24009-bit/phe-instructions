@@ -1,0 +1,13 @@
+instance_id,step_marks,key,numbers,note
+2023-75-Q23-d2,1,,25.51 (no unit printed),"p6 (FL-e5d2e709d0): one cell '1+1' beside the whole answer for 2 demands (d1 'What is BMI?' definition, d2 calculation); split by the paper's demands W-B01-1, the second 1 to d2. Printed: BMI = Weight (kg)/[Height(m)]^2; BMI = 72/(1·68x1·68) = 25.51 (given Weight= 72 kgs. Height= 1·68 mts.). Python 72/1.68^2 = 25.5102, so 25.51 correct. 400 dpi crop confirms 1+1, 72, 1·68, 25.51."
+2023-75-Q21-d2,1,,,"p5: one cell '1+1' beside the whole answer (d1 define flexibility, d2 list its types); split by demands W-B01-1, second 1 to d2; scheme prints '(Only types listed one mark to be given)' beside the types (Active Flexibility - (a) Static (b) Dynamic; Passive Flexibility). 400 dpi crop confirms."
+2023-75-Q05,1,(a),,"p4: '(a) Endurance', mark 1 printed in its own cell; options printed lower-case (a)-(d)."
+2023-75-Q01-VI,1,(a),,p4: Q1 cell prints '(a) Bhujangasana' then 'For visually impaired' '(a) Bhujangasana'; one mark '1' printed in the shared Q1 cell for both versions (not a separate mark for the VI line).
+2023-75-Q15,1,(c),,"p4: '(c) 1924', mark 1; the answer is a year (option text), no numerical answer with unit. 400 dpi crop confirms 1924."
+2023-75-Q31-d,1,,21 matches,"p8: one cell '1x4' beside the case answer (a)-(d); split by the four sub-parts W-B01-1, 1 to (d). Printed '(d). 21 matches'; Python 7x6/2 = 21, correct (formula printed in (b): N (N-1)/2). The VI alternative (committees) printed on p8 with no answer text on that page."
+2023C-75-Q03,1,(c),,"p4 (FL-36e41a3757): '(c) Shavasana', mark 1; options printed lower-case."
+2023C-75-Q32-i,1,,,"p9: one cell '1x4' beside parts (i)-(iv); split by sub-parts W-B01-1, 1 to (i). Printed answer '- Back scratch test'. ('2+2' further down the cell is the VI alternative's.)"
+2023C-75-Q14,1,(b),,"p4: '(b) Pes planus', mark 1."
+2023C-75-Q31A-iv,1,,,"p8: one cell '1x4' beside (i)-(iv); split by sub-parts W-B01-1, 1 to (iv). Side A = first alternative of (iv): 'Vitamin K is needed for blood-clotting' (K bold in the blank); side B (after OR) is 'Night blindness ... Vitamin A'. '1+1.5+1.5' lower in the cell belongs to the VI alternative."
+2023C-75-Q01,1,(a),,"p4: '(a) Technical', mark 1."
+2023C-75-Q26,1 | 1 | 1,,,"p6: one cell '1x3' beside the answer, '(any relevant 3 points)'; four points printed: 1. Fiber/Roughage, 2. Water (p6), 3. Flavouring Agents, 4. Colour Compound (p7 top; answer runs over the page break, the mark is printed on p6). Lines = first 3 points at 1 each; 4th point accepted as alternative."
